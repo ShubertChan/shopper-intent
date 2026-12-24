@@ -56,11 +56,25 @@ The two networks were separated by less than .001 validation AP. The 16-unit net
 
 December's purchase rate is roughly half November's. The drop in AP alone cannot distinguish a change in label prevalence from a change in ranking quality. This is one historical split with one seed. A follow-up could validate several rolling cutoffs and measure how the threshold transfers.
 
+## Does the October winner change with the seed?
+
+The difference in October AP between the two networks was only .0003 at seed 42. A follow-up repeated training at five seeds with the same examples, features and optimisation settings. Each run changes the initial weights and mini-batch order. The checkpoint rule stays fixed.
+
+| Candidate | Mean October AP | Range | First place |
+| --- | ---: | ---: | ---: |
+| Logistic regression | .2550 | .2528–.2591 | 0/5 |
+| 16-unit MLP | .3080 | .3040–.3203 | 2/5 |
+| 32-unit MLP | .3140 | .3042–.3190 | 3/5 |
+
+The 32-unit network led for seeds 7, 21 and 68. The 16-unit network led for 42 and 95. The choice between the networks is sensitive to the seed. All five runs share the same 549 validation sessions, so their variation only describes training randomness. The original seed-42 model and test report remain unchanged.
+
+Run `python compare_seeds.py` to regenerate [all 15 validation results](reports/validation_seeds.csv). The [comparison](compare_seeds.py) uses training and October data only and leaves the exported model untouched.
+
 ## Inspect the run
 
 - [Metrics, configuration and confusion counts](reports/metrics.json) and [per-epoch history](reports/history.csv)
 - [Model and optimiser](model.py), [training pipeline](train.py), [prediction](predict.py) and [offline tests](test_model.py)
-- Tests check analytic gradients against finite differences, tied scores, feature exclusions, temporal partitioning and model export.
+- Tests check analytic gradients against finite differences, tied scores, feature exclusions, temporal partitioning, model export and seed comparison without test rows.
 
 ## Data credit
 

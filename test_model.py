@@ -50,6 +50,19 @@ class Checks(unittest.TestCase):
         with self.assertRaises(ValueError):
             transform([dict(new, ProductRelated=-1)], schema)
 
+    def test_seed_comparison_uses_only_train_and_validation(self):
+        from compare_seeds import compare
+        from train import CANDIDATES
+        examples = [dict(self.row, Revenue='TRUE', ProductRelated=5),
+                    dict(self.row, Revenue='FALSE', ProductRelated=1)]
+        groups = dict(train=examples * 3, validation=examples)
+        rows = compare(groups, seeds=(17, 22))
+        expected = {(s, m) for s in (17, 22) for m in CANDIDATES}
+        self.assertEqual({(r['seed'], r['model']) for r in rows}, expected)
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual(rows, compare(groups, seeds=(17, 22)))
+        self.assertTrue(all(0 < r['validation_ap'] <= 1 for r in rows))
+
     def test_ranking_ties_and_threshold(self):
         y = np.array([0, 1, 1, 0])
         self.assertAlmostEqual(average_precision(y, np.ones(4)), .5)
