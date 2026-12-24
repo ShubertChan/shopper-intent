@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 322" width="920" height="322">
+<title>Average precision by candidate and month</title>
+<rect width="920" height="322" fill="#f5f8fb" rx="16"/>
+<text x="26" y="36" fill="#19344d" font-family="Arial, sans-serif" font-size="22" font-weight="700">Average precision</text>
+<text x="26" y="62" fill="#265fac" font-family="Arial, sans-serif" font-size="15" font-weight="600">October validation</text>
+<text x="200" y="62" fill="#06776b" font-family="Arial, sans-serif" font-size="15" font-weight="600">November + December test</text>
+<text x="26" y="111" fill="#19344d" font-family="Arial, sans-serif" font-size="16" font-weight="600">Logistic</text>
+<rect x="126" y="88" width="240.08" height="15" fill="#265fac" rx="3"/>
+<text x="374.08494077071884" y="101" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.255</text>
+<rect x="126" y="109" width="325.28" height="15" fill="#06776b" rx="3"/>
+<text x="459.28250464075967" y="122" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.346</text>
+<text x="26" y="177" fill="#19344d" font-family="Arial, sans-serif" font-size="16" font-weight="600">MLP 16</text>
+<rect x="126" y="154" width="286.21" height="15" fill="#265fac" rx="3"/>
+<text x="420.21433012675146" y="167" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.304</text>
+<rect x="126" y="175" width="279.22" height="15" fill="#06776b" rx="3"/>
+<text x="413.2209165498908" y="188" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.297</text>
+<text x="26" y="243" fill="#19344d" font-family="Arial, sans-serif" font-size="16" font-weight="600">MLP 32</text>
+<rect x="126" y="220" width="285.92" height="15" fill="#265fac" rx="3"/>
+<text x="419.92046886584757" y="233" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.304</text>
+<rect x="126" y="241" width="285.76" height="15" fill="#06776b" rx="3"/>
+<text x="419.76343689267253" y="254" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.304</text>
+<path d="M533 24V292" stroke="#c8d6e1"/>
+<text x="562" y="36" fill="#19344d" font-family="Arial, sans-serif" font-size="20" font-weight="700">Selected model by month</text>
+<text x="562" y="62" fill="#06776b" font-family="Arial, sans-serif" font-size="15" font-weight="600">Test AP</text>
+<text x="669" y="62" fill="#606f80" font-family="Arial, sans-serif" font-size="15" font-weight="600">Purchase rate</text>
+<text x="562" y="111" fill="#19344d" font-family="Arial, sans-serif" font-size="16" font-weight="600">Nov</text>
+<rect x="612" y="88" width="224.09" height="15" fill="#06776b" rx="3"/>
+<text x="844.087387771212" y="101" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.345</text>
+<rect x="612" y="109" width="164.78" height="15" fill="#77889c" rx="3"/>
+<text x="784.7765176784524" y="122" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.254</text>
+<text x="562" y="196" fill="#19344d" font-family="Arial, sans-serif" font-size="16" font-weight="600">Dec</text>
+<rect x="612" y="173" width="153.69" height="15" fill="#06776b" rx="3"/>
+<text x="773.6946357256197" y="186" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.236</text>
+<rect x="612" y="194" width="81.30" height="15" fill="#77889c" rx="3"/>
+<text x="701.2970469021425" y="207" fill="#19344d" font-family="Arial, sans-serif" font-size="14" font-weight="600">0.125</text>
+<text x="26" y="298" fill="#496078" font-family="Arial, sans-serif" font-size="14" font-weight="400">Higher is better. Each pair of bars starts at zero.</text>
+<text x="562" y="269" fill="#496078" font-family="Arial, sans-serif" font-size="14" font-weight="400">Test sessions</text>
+<text x="562" y="297" fill="#19344d" font-family="Arial, sans-serif" font-size="22" font-weight="700">4,725</text>
+</svg>

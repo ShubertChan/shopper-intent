@@ -1,0 +1,15 @@
+{
+  "Administrative": 2,
+  "Administrative_Duration": 29.5,
+  "Informational": 1,
+  "Informational_Duration": 15.0,
+  "ProductRelated": 47,
+  "ProductRelated_Duration": 980,
+  "SpecialDay": 0.0,
+  "OperatingSystems": "2",
+  "Browser": "2",
+  "Region": "1",
+  "TrafficType": "3",
+  "VisitorType": "Returning_Visitor",
+  "Weekend": true
+}
